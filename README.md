@@ -1,16 +1,49 @@
-## Hi there 👋
+# Hi there 👋, I'm Diego J. Souza
 
-<!--
-**diegojrsouza/diegojrsouza** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Data Science Master’s graduate (ISCTE Business School, Dec 2025)  
+💻 7+ years in software development | Current Tech Lead on OutSystems projects  
+📊 Skilled in Python, R, SQL, and Machine Learning  
+🤖 Passionate about solving real-world problems with data and turning insights into action  
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I started my career as a software developer, gaining experience in requirements analysis, development, and testing. Over the years, I have evolved into leading teams on OutSystems projects while developing a strong interest in Data Science and Machine Learning.
+
+Currently, I am focusing on building a solid portfolio in Data Science, including:
+
+- Data analysis and visualization projects  
+- Machine learning predictive models  
+- End-to-end projects with deployment and dashboards  
+
+I am motivated to apply my technical background to **analytics-driven decision-making** and continue learning in real-world data projects.
+
+---
+
+## Skills & Tools
+
+- **Languages:** Python, R, SQL  
+- **Machine Learning:** Scikit-learn, TensorFlow (basics), ML pipelines  
+- **Data Visualization:** Matplotlib, Seaborn, Plotly  
+- **Database & Tools:** SQL Server, Postman, Git/GitHub  
+- **Other:** OutSystems, Software Development & Team Leadership  
+
+---
+
+## Projects (coming soon)
+
+I am currently building my public portfolio with projects that showcase my skills in Data Science. Upcoming projects include:
+
+1. **Exploratory Data Analysis (EDA)** – Real-world datasets with actionable insights  
+2. **Machine Learning Models** – Regression, Classification, and evaluation pipelines  
+3. **End-to-End Data Science Projects** – Full ML workflows with dashboards and deployable apps  
+
+---
+
+## 📫 Contact Me
+
+- LinkedIn: [Diego J. Souza](https://www.linkedin.com/in/diegojsouza/)  
+- Email: diegojsouza@example.com  
+
+---
