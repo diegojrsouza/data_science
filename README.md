@@ -1,4 +1,4 @@
-# Hi there 👋, I'm Diego J. Souza
+# Hi there 👋, I'm Diego Souza
 
 🎓 Data Science Master’s graduate (ISCTE Business School, Dec 2025)  
 💻 7+ years in software development | Current Tech Lead on OutSystems projects  
