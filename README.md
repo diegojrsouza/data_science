@@ -43,7 +43,8 @@ I am currently building my public portfolio with projects that showcase my skill
 
 ## 📫 Contact Me
 
-- LinkedIn: [Diego J. Souza](https://www.linkedin.com/in/diegojsouza/)  
-- Email: diegojsouza@example.com  
+- LinkedIn: [Diego Souza](https://www.linkedin.com/in/diegojsouza/)  
+- Email: diegojsouza@outlook.pt
+- Phone: +351 925 805 519
 
 ---
