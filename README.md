@@ -31,10 +31,14 @@ I am motivated to apply my technical background to **analytics-driven decision-m
 
 ---
 
-## Projects (coming soon)
+## Projects
 
-I am currently building my public portfolio with projects that showcase my skills in Data Science. Upcoming projects include:
+I am building my public portfolio with projects showcasing my skills and practical experience in Data Science, Machine Learning, and Financial Data Analysis.
 
+# Completed Projects
+1. **Hybrid Models – Stock Price Prediction** – MSc thesis combining Reinforcement Learning and Supervised Learning for algorithmic trading in technology-sector stocks.
+
+# Upcoming Projects
 1. **Exploratory Data Analysis (EDA)** – Real-world datasets with actionable insights  
 2. **Machine Learning Models** – Regression, Classification, and evaluation pipelines  
 3. **End-to-End Data Science Projects** – Full ML workflows with dashboards and deployable apps  
