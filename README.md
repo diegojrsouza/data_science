@@ -1,7 +1,7 @@
 # Hi there 👋, I'm Diego Souza
 
 🎓 Data Science Master’s graduate (ISCTE Business School, Dec 2025)  
-💻 7+ years in software development | Current Tech Lead on OutSystems projects  
+💻 9+ years in software development | Current Tech Lead on OutSystems projects  
 📊 Skilled in Python, R, SQL, and Machine Learning  
 🤖 Passionate about solving real-world problems with data and turning insights into action  
 
